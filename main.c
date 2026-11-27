@@ -3,6 +3,8 @@
 
 int main() {
 
+    // Simple C Calculator - Version 1.1
+
     printf("============================\n");
     printf("       C CALCULATOR         \n");
     printf("============================\n");
